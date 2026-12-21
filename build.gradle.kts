@@ -22,7 +22,7 @@ repositories {
 val SPRINGDOC_OPENAPI_VERSION = "3.3.0"
 val MICROMETER_PROMETHEUS_VERSION = "1.18.1"
 val LOGSTASH_VERSION = "9.0"
-val gcpBomVersion = "26.96.0"
+val gcpBomVersion = "26.97.0"
 
 dependencies {
     implementation(platform("com.google.cloud:libraries-bom:$gcpBomVersion"))
